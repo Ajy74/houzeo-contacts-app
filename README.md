@@ -76,7 +76,7 @@ lib/
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/<your-username>/houzeo-contacts-app.git
+git clone https://github.com/Ajy74/houzeo-contacts-app.git
 cd houzeo-contacts-app
 ```
 
@@ -108,10 +108,13 @@ build/app/outputs/flutter-apk/app-release.apk
 
 ---
 
-## 📱 Screenshots & Apk file
+## Screenshots
 
 Screenshots are available in the `/screenshots` folder.
-Apk file download link `[text](https://we.tl/t-pTROwaPzAT)` **download url will auto expire after 3 days**.
+
+## Apk file
+* Apk file download link **`https://we.tl/t-pTROwaPzAT`**
+* **download url will auto expire after 3 days**
 
 ---
 
